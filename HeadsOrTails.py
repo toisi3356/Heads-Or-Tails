@@ -3,6 +3,10 @@ import random
 heads_count = 0
 tails_count = 0
 
+print("Who are you?")
+name = str(input("> "))
+print(f"Hello, {name}!")
+
 print("Tossing a coin...")
 for i in range(3):
     random_value = random.randint(0, 1)
@@ -16,6 +20,6 @@ for i in range(3):
 print(f"Heads: {heads_count}, Tails: {tails_count}")
 
 if heads_count > tails_count:
-    print("You won")
+    print(f"{name} won")
 else:
-    print("You lost")
+    print(f"{name} lost")
